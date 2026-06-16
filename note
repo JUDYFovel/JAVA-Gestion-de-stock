@@ -1,0 +1,9 @@
+# premier :
+ PS C:\Users\canis\Desktop\JAVA> cd C:\Users\canis\Desktop\JAVA                                       
+>> java -cp "stock-management\src\main\java" com.stock.allinone.StockManagementApp    
+
+# seconde: 
+PS C:\Users\canis\Desktop\JAVA> cd C:\Users\canis\Desktop\JAVA\stock-client\src                      
+>> javac StockClient.java                                                             
+>> java StockClient
+
